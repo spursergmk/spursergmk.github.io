@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "lastSyncedAt": "2026-12-05T08:58:57.316Z",
+  "lastSyncedAt": "2026-12-05T21:16:14.326Z",
   "source": {
     "provider": "PlaylistOut Public API",
     "profileUrl": "https://c6.y.qq.com/base/fcgi-bin/u?__=fEuCQJiX90v6",
@@ -19,8 +19,8 @@
   "playlistCount": 94,
   "trackCount": 592,
   "unparsedDateCount": 0,
-  "sourcePlaylistCount": 123,
-  "excludedUndatedPlaylistCount": 29,
+  "sourcePlaylistCount": 124,
+  "excludedUndatedPlaylistCount": 30,
   "playlists": [
     {
       "id": "9813603387",
